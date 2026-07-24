@@ -1,0 +1,23 @@
+# RetroArch key|final non-secret value
+cheevos_auto_screenshot|true
+cheevos_badges_enable|true
+cheevos_challenge_indicators|true
+cheevos_enable|true
+cheevos_hardcore_mode_enable|false
+cheevos_richpresence_enable|true
+cheevos_start_active|false
+cheevos_test_unofficial|false
+cheevos_verbose_enable|true
+cheevos_visibility_account|true
+cheevos_visibility_lboard_cancel|true
+cheevos_visibility_lboard_start|true
+cheevos_visibility_lboard_submit|true
+cheevos_visibility_lboard_trackers|true
+cheevos_visibility_mastery|true
+cheevos_visibility_progress_tracker|true
+cheevos_visibility_summary|1
+cheevos_visibility_unlock|true
+menu_enable_widgets|true
+menu_widget_scale_auto|false
+menu_widget_scale_factor|1.300000
+menu_widget_scale_factor_windowed|1.300000

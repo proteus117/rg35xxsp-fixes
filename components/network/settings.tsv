@@ -1,0 +1,9 @@
+# Relative path under /opt/muos/config|value
+settings/network/compat|1
+settings/network/wait_timer|30
+settings/network/mod_retry|3
+settings/network/con_retry|3
+settings/network/boot|1
+settings/network/wake|1
+settings/network/monitor|1
+network/dns|1.1.1.1

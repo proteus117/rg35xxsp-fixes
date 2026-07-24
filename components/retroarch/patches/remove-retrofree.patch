@@ -1,0 +1,32 @@
+diff --git a/module/muxtweakadv.c b/module/muxtweakadv.c
+index c4540db..3403281 100755
+--- a/module/muxtweakadv.c
++++ b/module/muxtweakadv.c
+@@ -52,7 +52,6 @@ static void save_tweak_options(void) {
+     CHECK_AND_SAVE_STD(tweakadv, Led, "settings/advanced/led", INT, 0);
+     CHECK_AND_SAVE_STD(tweakadv, RandomTheme, "settings/advanced/random_theme", INT, 0);
+     CHECK_AND_SAVE_STD(tweakadv, RetroWait, "settings/advanced/retrowait", INT, 0);
+-    CHECK_AND_SAVE_STD(tweakadv, RetroFree, "settings/advanced/retrofree", INT, 0);
+     CHECK_AND_SAVE_STD(tweakadv, RetroCache, "settings/advanced/retrocache", INT, 0);
+     CHECK_AND_SAVE_STD(tweakadv, Activity, "settings/advanced/activity", INT, 0);
+     CHECK_AND_SAVE_STD(tweakadv, Verbose, "settings/advanced/verbose", INT, 0);
+@@ -164,7 +163,6 @@ static void init_navigation_group(void) {
+     INIT_OPTION_ITEM(-1, tweakadv, Led, lang.MUXTWEAKADV.LED, "led", disabled_enabled, 2);
+     INIT_OPTION_ITEM(-1, tweakadv, RandomTheme, lang.MUXTWEAKADV.RANDOMTHEME, "randomtheme", disabled_enabled, 2);
+     INIT_OPTION_ITEM(-1, tweakadv, RetroWait, lang.MUXTWEAKADV.RETROWAIT, "retrowait", disabled_enabled, 2);
+-    INIT_OPTION_ITEM(-1, tweakadv, RetroFree, lang.MUXTWEAKADV.RETROFREE, "retrofree", disabled_enabled, 2);
+     INIT_OPTION_ITEM(-1, tweakadv, RetroCache, lang.MUXTWEAKADV.RETROCACHE, "retrocache", disabled_enabled, 2);
+     INIT_OPTION_ITEM(-1, tweakadv, Activity, lang.MUXTWEAKADV.ACTIVITY, "activity", disabled_enabled, 2);
+     INIT_OPTION_ITEM(-1, tweakadv, Verbose, lang.MUXTWEAKADV.VERBOSE, "verbose", disabled_enabled, 2);
+diff --git a/module/ui/ui_muxshare.h b/module/ui/ui_muxshare.h
+index a7c13cc..d290cc9 100755
+--- a/module/ui/ui_muxshare.h
++++ b/module/ui/ui_muxshare.h
+@@ -385,7 +385,6 @@
+     TWEAKADV(Led,         LED,         "led")         \
+     TWEAKADV(RandomTheme, RANDOMTHEME, "randomtheme") \
+     TWEAKADV(RetroWait,   RETROWAIT,   "retrowait")   \
+-    TWEAKADV(RetroFree,   RETROFREE,   "retrofree")   \
+     TWEAKADV(RetroCache,  RETROCACHE,  "retrocache")  \
+     TWEAKADV(Activity,    ACTIVITY,    "activity")    \
+     TWEAKADV(Verbose,     VERBOSE,     "verbose")     \

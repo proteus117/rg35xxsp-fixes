@@ -1,0 +1,8 @@
+# Exact paths handled by the optional hardening profile
+opt/muos/bin/tailscale
+opt/muos/bin/tailscaled
+opt/openssh
+opt/sftpgo
+opt/muos/bin/ttyd
+opt/muos/bin/syncthing
+opt/muos/bin/syncthing.backup
